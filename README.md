@@ -67,6 +67,16 @@ Escríbelo en la publicación donde encontraste el juego, o abre un [reporte aqu
 
 **[Download the Windows demo (78 MB)](../../releases/latest)** · **[Watch the trailer](../../releases/latest/download/El_Mandado_trailer.mp4)** — prologue, Monday and Tuesday, 40 to 70 minutes. **Spanish only for now.** Unzip and run `ElMandado_demo_prueba.exe`; if Windows says "Windows protected your PC", click "More info" → "Run anyway" (the build is not digitally signed yet). Requires 64-bit Windows 10/11 and a Vulkan-capable GPU. The game does not go online or collect any data.
 
+| Action | Keyboard | Gamepad |
+|---|---|---|
+| Move | W A S D or arrow keys | Left stick or D-pad |
+| Interact / talk | E, Space or Enter | A |
+| Back | Q or Backspace | B |
+| Run | Shift | Left trigger |
+| Santi's journal | Tab | Back / Select |
+| Map | M | Y |
+| Pause and "Guardar aquí" (save here) | Esc | Start |
+
 This is a **test build**: feedback on where you got lost, what felt slow and any bugs is very welcome (reply in the post where you found it, or [open an issue](../../issues/new)).
 
 © 2026 NEYA. All rights reserved. You may download, play and share the link to this page; please don't re-upload or sell the file. This repository only contains the demo; the game's source code is not public.
