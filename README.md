@@ -24,6 +24,8 @@ Requisitos: Windows 10 u 11 de 64 bits y una tarjeta de video compatible con Vul
 
 El juego **no se conecta a internet ni recoge datos**.
 
+**Comprobar la descarga (opcional).** Las [notas de la versión](../../releases/latest) traen la huella SHA-256 del `.zip`. Para compararla, abre PowerShell en la carpeta donde lo descargaste y escribe `Get-FileHash .\ElMandado_demo_prueba_*.zip`. Si la huella no coincide, vuelve a descargarlo desde esta página.
+
 ## Cómo se ve
 
 | | |
